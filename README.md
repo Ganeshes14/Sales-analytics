@@ -5,7 +5,7 @@ Sales Analytics Dashboard using Power BI
 
 This project analyzes sales data using Microsoft Power BI. It helps understand sales performance, revenue trends, product performance, and regional sales.
 
-#Tools Used
+# Tools Used
 
 Microsoft Power BI Desktop
 
@@ -15,7 +15,7 @@ Power Query
 
 DAX
 
-#Project Objectives
+# Project Objectives
 
 Analyze total sales and revenue.
 
@@ -27,7 +27,7 @@ Understand monthly sales trends.
 
 Track overall business performance.
 
-#Dashboard KPIs
+# Dashboard KPIs
 
 Total Sales
 
@@ -37,7 +37,7 @@ Total Quantity Sold
 
 Average Order Value
 
-#Dashboard Visualizations
+# Dashboard Visualizations
 
 Monthly Sales Trend
 
@@ -49,6 +49,6 @@ Top 5 Products
 
 Sales Performance Summary
 
-#Conclusion
+# Conclusion
 
 This project demonstrates how Power BI can be used to analyze sales data and create an interactive dashboard for business decision-making.
