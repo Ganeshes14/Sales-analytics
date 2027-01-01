@@ -1,7 +1,7 @@
 # Sales-analytics
 Sales Analytics Dashboard using Power BI
 
-#Project Overview
+# Project Overview
 
 This project analyzes sales data using Microsoft Power BI. It helps understand sales performance, revenue trends, product performance, and regional sales.
 
